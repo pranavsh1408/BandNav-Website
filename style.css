@@ -98,3 +98,48 @@ h1{font-size:clamp(44px,11vw,64px);margin:18px 0}.hero .wrap{display:flex;flex-d
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 
 .releaseLinks{display:flex;flex-wrap:wrap;column-gap:24px}
+.navActions,.github{display:flex;align-items:center;gap:16px}
+.github{gap:6px;font-weight:600;font-size:15px}
+.github span{font:bold 17px monospace;color:var(--mint)}
+.github:hover{color:var(--mint)}
+#siteTheme{width:auto;font-size:15px;height:42px;border-radius:12px}
+#themeHelp{grid-column:1/-1;max-width:410px;justify-self:end;font-size:14px}
+.daySite{--bg:#f9fcfb;--rule:#cedfdd;--mint:#006d58;color-scheme:light}
+.daySite body,.daySite footer .brand{color:#102338}
+.daySite .links,.daySite p,.daySite #demoState{color:#384e57}
+.daySite small,.daySite footer{color:#48626b}
+.daySite .art canvas{filter:invert(1) hue-rotate(188deg) saturate(.9)}
+.daySite .tint{background:#e9f4f0}
+.daySite .stage{background:radial-gradient(ellipse,#9adcca,transparent 68%)}
+.daySite select,.daySite .manager{background:#fff;color:#102338;border-color:#bcd3cc}
+.daySite .appRow,.daySite #confirmDemo,.daySite #demoState{border-color:var(--rule)}
+.daySite .btn:not(.outline),.daySite .appIcon:not(.other){color:white}
+.daySite .btn:hover{background:#005344;color:white}
+.daySite #installDemo:enabled{background:#daf6eb}
+.daySite #removeDemo,.daySite #approveDemo{color:#a33232}
+.daySite input:checked:before{background:white}
+.daySite .play i{border-color:#42675e}
+.daySite .links a:hover{color:var(--mint)}
+@media(max-width:1150px){.links{gap:15px}.navActions{gap:10px}.wrap{width:92%}}
+@media(max-width:980px){
+ nav{height:auto;flex-wrap:wrap;padding:16px 0;gap:14px}
+ .links{order:3;justify-content:center;gap:26px;width:100%}
+}
+@media(max-width:600px){
+ .links{gap:4px;justify-content:space-between}
+ .navActions{gap:8px}
+ .github span{display:none}
+ #siteTheme,.github{font-size:14px}
+ #siteTheme{height:36px;padding:4px}
+ nav .small{height:36px;font-size:13px;padding:0 10px}
+ nav .small span{display:none}
+ #themeHelp{justify-self:start}
+}
+@media(max-width:435px){
+ nav{gap:10px}
+ nav .brand{font-size:20px;gap:6px}
+ nav .brand i{width:21px;height:24px}
+ nav .small{display:none}
+ .links{font-size:13px}
+}
+@media(max-width:350px){.links{font-size:12px}footer .wrap{font-size:12px}footer .brand{font-size:16px;gap:4px}}
