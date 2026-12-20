@@ -98,10 +98,7 @@ h1{font-size:clamp(44px,11vw,64px);margin:18px 0}.hero .wrap{display:flex;flex-d
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 
 .releaseLinks{display:flex;flex-wrap:wrap;column-gap:24px}
-.navActions,.github{display:flex;align-items:center;gap:16px}
-.github{gap:6px;font-weight:600;font-size:15px}
-.github span{font:bold 17px monospace;color:var(--mint)}
-.github:hover{color:var(--mint)}
+.navActions{display:flex;align-items:center;gap:16px}
 #siteTheme{width:auto;font-size:15px;height:42px;border-radius:12px}
 #themeHelp{grid-column:1/-1;max-width:410px;justify-self:end;font-size:14px}
 .daySite{--bg:#f9fcfb;--rule:#cedfdd;--mint:#006d58;color-scheme:light}
@@ -128,8 +125,7 @@ h1{font-size:clamp(44px,11vw,64px);margin:18px 0}.hero .wrap{display:flex;flex-d
 @media(max-width:600px){
  .links{gap:4px;justify-content:space-between}
  .navActions{gap:8px}
- .github span{display:none}
- #siteTheme,.github{font-size:14px}
+ #siteTheme{font-size:14px}
  #siteTheme{height:36px;padding:4px}
  nav .small{height:36px;font-size:13px;padding:0 10px}
  nav .small span{display:none}
