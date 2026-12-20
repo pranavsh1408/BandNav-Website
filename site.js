@@ -71,7 +71,7 @@ install.onclick = () => {
   bandState.textContent = 'app.bandnav.live'
   install.textContent = 'Installed'
   install.disabled = true
-  demoState.textContent = 'BandNav 1.2.0 is installed on the demo band.'
+  demoState.textContent = 'BandNav 1.0.0 is installed on the demo band.'
 }
 remove.onclick = () => {
   confirmRemoval.hidden = false
@@ -92,6 +92,6 @@ reset.onclick = () => {
   sampleApp.hidden = false
   install.disabled = false
   install.textContent = 'Install'
-  bandState.textContent = 'Bundled · v1.2.0'
+  bandState.textContent = 'Bundled · v1.0.0'
   demoState.textContent = 'Try installing BandNav or removing Trail Timer.'
 }
