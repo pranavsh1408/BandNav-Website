@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BandNav — Google Maps on Xiaomi Smart Band 10</title>
-<link rel="stylesheet" href="device.css"><link rel="stylesheet" href="style.css?v=themes1">
+<title>BandNav — Google Maps for Xiaomi Smart Band 10, 9 and 9 Pro</title>
+<link rel="stylesheet" href="device.css"><link rel="stylesheet" href="style.css?v=bands120">
 </head><body>
 <header><nav class="wrap">
 <a class="brand" href="#home"><i></i>BandNav</a>
-<div class="links"><a href="#demo">How it works</a><a href="#display">Display</a><a href="#download">Wrist apps</a><a href="#setup">Setup</a><a href="#faq">FAQ</a></div>
+<div class="links"><a href="#demo">How it works</a><a href="#display">Display</a><a href="#bands">Bands</a><a href="#setup">Setup</a><a href="#faq">FAQ</a></div>
 <div class="navActions">
 <a class="github" href="https://github.com/pranavsh1408/BandNav" aria-label="BandNav on GitHub" title="BandNav on GitHub"><span aria-hidden="true">&lt;/&gt;</span> GitHub</a>
 <select id="siteTheme" aria-label="Website theme" title="Website theme"><option>Auto</option><option>Light</option><option>Dark</option></select>
@@ -16,11 +16,22 @@
 <section class="hero"><div class="wrap">
 <div class="art" aria-label="BandNav on a Xiaomi Smart Band 10 showing a left turn in 200 metres">
 <canvas></canvas><div class="watch"></div></div>
-<div class="intro"><div class="kicker"><i></i>Xiaomi Smart Band 10</div>
+<div class="intro"><div class="kicker"><i></i>Xiaomi Smart Band 10 &middot; 9 &amp; 9 Pro beta</div>
 <h1>Navigation on<br><em>your wrist.</em></h1>
 <p>Follow Google Maps turns on your band with live directions, distance and vibration alerts. Keep your phone in your pocket.</p>
 <div class="buttons"><a class="btn" href="#download">Download BandNav <span>↓</span></a><a class="play" href="#demo"><i></i>Watch demo</a></div>
 </div></div></section>
+<section id="bands" class="wrap">
+  <div class="kicker">Compatibility</div>
+  <h2>Supported bands</h2>
+  <div class="models">
+    <article><small>Navigation tested</small><h3>Smart Band 10</h3><p>Global model &middot; 212 &times; 520</p><p>Stacked directions and trip details. Available in the stable release and the beta.</p></article>
+    <article><small>Experimental &middot; 1.2 beta</small><h3>Smart Band 9</h3><p>192 &times; 490</p><p>A narrow layout keeps the clock above the turn arrow and stacks the trip details below.</p></article>
+    <article><small>Experimental &middot; 1.2 beta</small><h3>Smart Band 9 Pro</h3><p>336 &times; 480</p><p>The wider screen shows time remaining, distance left and ETA side by side.</p></article>
+  </div>
+  <p>Band 9 and 9 Pro layouts have passed simulations. Installation, syncing and vibration still need testing on both devices. Your band must allow custom apps.</p>
+  <a class="guide" href="#download">Get BandNav for Android &darr;</a>
+</section>
 <section id="demo" class="wrap split">
 <div><div class="kicker">How it works</div><h2>See every turn<br>in sync.</h2>
 <p>BandNav reads the Google Maps navigation notification on Android. Mi Fitness sends each new direction to your wrist, even while your phone is locked.</p>
@@ -30,7 +41,7 @@
 <section class="tint" id="display"><div class="wrap split">
 <div class="stage"><div class="watch"></div></div>
 <div><div class="kicker">Band display</div><h2>Choose your view.</h2>
-<p>Try a turn, switch themes or hide trip details. These controls change the preview here.</p>
+<p>Try a turn, switch themes or hide trip details on this Band 10 preview. Open Band display in the Android beta to preview all three models.</p>
 <div class="settings">
 <label for="turn">Direction</label><select id="turn"><option>Continue</option><option selected>Turn left</option><option>Turn right</option><option>U-turn</option><option>Arrived</option></select>
 <label for="layout">Layout</label><select id="layout"><option value="511">Optimized full</option><option value="95">Essentials</option><option value="5">Minimal</option></select>
@@ -42,14 +53,14 @@
 </div></div></div></section>
 <section id="download" class="wrap split">
   <div>
-    <div class="kicker">BandNav 1.1 &middot; Beta 2</div>
+    <div class="kicker">BandNav 1.2.0 &middot; Beta 1</div>
     <h2>Manage apps<br>on your band.</h2>
-    <p>Install BandNav from your phone, see the custom apps on your Smart Band 10 and remove apps you no longer use.</p>
-    <p class="note">The Android download includes the v1.0 wrist app. Direct Bluetooth requires your saved pairing or band key. Installation and removal still need testing on a physical band.</p>
-    <a class="btn" href="https://github.com/pranavsh1408/BandNav/releases/download/v1.1.0-beta2/BandNav-v1.1.0-beta2.apk">Download Beta 2 APK <span>&darr;</span></a>
-    <div class="releaseLinks"><a href="#setup" class="guide">Beta setup guide &rarr;</a><a class="guide" href="https://github.com/pranavsh1408/BandNav/releases/tag/v1.1.0-beta2">Release notes &amp; files &nearr;</a></div>
+    <p>Install BandNav from your phone, see the custom apps on your band and remove apps you no longer use.</p>
+    <p class="note">The Android download includes the v1.2.0 wrist app. Direct Bluetooth requires your saved pairing or band key. Installation and removal still need testing on a physical band.</p>
+    <a class="btn" href="https://github.com/pranavsh1408/BandNav/releases/download/v1.2.0-beta1/BandNav-v1.2.0-beta1.apk">Download v1.2.0 Beta 1 APK <span>&darr;</span></a>
+    <div class="releaseLinks"><a href="#setup" class="guide">Beta setup guide &rarr;</a><a class="guide" href="https://github.com/pranavsh1408/BandNav/releases/tag/v1.2.0-beta1">Release notes &amp; files &nearr;</a></div>
     <details class="stable">
-      <summary>Stable v1.0 downloads</summary>
+      <summary>Stable v1.0 downloads for Band 10</summary>
       <p>Prefer the original setup? Install the Android APK and use Notify for Xiaomi to transfer the RPK to the band.</p>
       <div class="buttons">
         <a class="btn outline" href="https://github.com/pranavsh1408/BandNav/releases/download/v1.0/BandNav-v1.0.apk">Android APK &darr;</a>
@@ -62,7 +73,7 @@
     <p>Interactive example with sample apps. Changes only affect this preview.</p>
     <div class="appRow">
       <i class="appIcon"></i>
-      <div><strong>BandNav</strong><small id="bandState">Bundled &middot; v1.0</small></div>
+      <div><strong>BandNav</strong><small id="bandState">Bundled &middot; v1.2.0</small></div>
       <button id="installDemo">Install</button>
     </div>
     <div class="appRow" id="sampleApp">
@@ -77,13 +88,13 @@
     <div id="demoState" role="status">Try installing BandNav or removing Trail Timer.</div>
   </div>
 </section>
-<section id="setup" class="wrap split info"><div><div class="kicker">Beta 2 setup guide</div><h2>From phone<br>to wrist.</h2><p>Pair your Smart Band 10 with Android and sync it in Mi Fitness. If BandNav 1.0 is already on your wrist, go straight from step 1 to step 3.</p></div>
+<section id="setup" class="wrap split info"><div><div class="kicker">1.2 Beta setup guide</div><h2>From phone<br>to wrist.</h2><p>Pair your band with Android and sync it in Mi Fitness. Update both apps for automatic screen detection. Skip step 2 if BandNav 1.2.0 is already on your wrist.</p></div>
 <div>
-<details open><summary>1. Install the Android app</summary><p>Open the <a href="https://github.com/pranavsh1408/BandNav/releases/download/v1.1.0-beta2/BandNav-v1.1.0-beta2.apk">Beta 2 APK</a> on your phone. If prompted, allow installation from your file manager. Install or update BandNav and open it. The wrist app is included.</p></details>
+<details open><summary>1. Install the Android app</summary><p>Open the <a href="https://github.com/pranavsh1408/BandNav/releases/download/v1.2.0-beta1/BandNav-v1.2.0-beta1.apk">v1.2.0 Beta 1 APK</a> on your phone. If prompted, allow installation from your file manager. Install or update BandNav and open it. The wrist app is included.</p></details>
 <details><summary>2. Install BandNav on your wrist</summary>
-<p>Pause Mi Fitness and Notify while leaving Bluetooth on. In BandNav, tap <strong>Manage wrist apps via Direct Bluetooth</strong>. Grant Nearby devices access. Use your saved pairing, or tap <strong>Show paired devices</strong>, select your Smart Band 10, enter the pairing key and tap <strong>Check pairing</strong>.</p>
+<p>Pause Mi Fitness and Notify while leaving Bluetooth on. In BandNav, tap <strong>Manage wrist apps via Direct Bluetooth</strong>. Grant Nearby devices access. Use your saved pairing, or tap <strong>Show paired devices</strong>, select your band, enter the pairing key and tap <strong>Check pairing</strong>.</p>
 <p>Choose <strong>Install on band</strong>, then <strong>Check and install</strong>. Keep the band close and the screen open. BandNav skips the transfer if the same or a newer version is installed. If the result is uncertain, refresh the wrist app list before retrying.</p>
-<p>Without a pairing key, use the wrist RPK in <a href="https://github.com/pranavsh1408/BandNav/releases/tag/v1.0">Stable v1.0 downloads</a> with Notify for Xiaomi. Close Notify after the transfer.</p></details>
+<p>Without a pairing key, try installing the <a href="https://github.com/pranavsh1408/BandNav/releases/download/v1.2.0-beta1/BandNav-v1.2.0-beta1.rpk">v1.2.0 wrist RPK</a> with Notify for Xiaomi. Close Notify after the transfer.</p></details>
 <details><summary>3. Connect through Mi Fitness</summary><p>Reopen Mi Fitness and sync your band. Open BandNav on your wrist. In BandNav on Android, choose Mi Fitness and tap Check connection. Grant Nearby devices and approve Xiaomi device management access when prompted. If discovery fails, see the log import instructions below.</p></details>
 <details><summary>4. Enable notification access</summary><p>Use Notification access in BandNav and select BandNav in Android settings. Allow Google Maps to show navigation notifications. BandNav reads the turn and trip information from those alerts.</p></details>
 <details><summary>5. Test the connection</summary><p>With navigation stopped and BandNav open on the band, tap Start 100-turn test. It sends silent directions for five minutes. You can lock the phone. Check Turns received on the wrist when the test ends.</p></details>
@@ -99,7 +110,7 @@
 <details><summary>Do I need to import the ZIP every time?</summary><p>No. BandNav saves the watch ID on your phone. You may need a new export if you switch bands, clear app data, forget the ID or re-pair. Keep diagnostic logs private.</p></details>
 <details><summary>Can Mi Fitness stay connected?</summary><p>Yes. Use Mi Fitness mode and close Notify after installing the wrist app. Direct Bluetooth mode needs a separate pairing key and can conflict with other connections.</p></details>
 <details><summary>Why does the band show Check Maps?</summary><p>Open the Google Maps navigation notification and check that it contains a recognizable maneuver. For unclear turns, BandNav asks you to check Maps. Trip details depend on the information Maps provides.</p></details>
-<details><summary>Which bands does BandNav support?</summary><p>Both downloads target Xiaomi Smart Band 10 and Android. The Band 10 global variant was used during development. Other models and Pro editions need separate testing.</p></details>
+<details><summary>Which bands does BandNav support?</summary><p>Navigation has been tested on Smart Band 10 Global. The 1.2 beta adds experimental layouts for Band 9 and Band 9 Pro. See <a href="#bands">supported bands</a> for testing status.</p></details>
 </div></section></main>
 <footer><div class="wrap"><a class="brand" href="#home"><i></i>BandNav</a><a href="https://github.com/pranavsh1408/BandNav/releases">Releases</a><a href="#home">Back to top ↑</a></div></footer>
-<script src="demo.js"></script><script src="site.js?v=themes1"></script></body></html>
+<script src="demo.js"></script><script src="site.js?v=bands120"></script></body></html>
